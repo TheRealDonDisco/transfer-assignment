@@ -1,4 +1,4 @@
-# Guido against Merge Master --- The ultimate fight
+# The Repository’s Requiem --- Guido vs Merge Master
 The Repository was a shimmering, ordered place. Code flowed like rivers, branches sprouted like fantastical trees, and the very air hummed with the potential for brilliant ideas – and colossal mistakes. At the heart of it all resided GitHub, a wise and ancient being, formed from the collective will of developers everywhere. He wasn’t a being of flesh and blood, but a swirling vortex of commits, a silent guardian of all that was written.
 
 Guido, a young, enthusiastic developer, was one of GitHub’s most devoted followers. He loved the flexibility, the power to undo, the ability to collaborate. But lately, a dark shadow had fallen over the Repository: the Merge Master.
