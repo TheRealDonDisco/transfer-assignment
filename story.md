@@ -23,7 +23,7 @@ Suddenly, the Repository began to hum with a new rhythm – the activation of a 
 
 “What… what is this?” the Merge Master sputtered, his form flickering violently. “You're flooding the system! My chaos is being managed!” The continuous integration process was relentlessly merging the tested and validated code from ‘feature/order’ and ‘feature/history’ back into main whenever it passed all the automated tests, facilitated through the pull requests.
 
-Guido skillfully used git checkout main to examine the state of the main branch and merged all pull requests after the team approved them, flawlessly integrating the changes from back into the trunk. He resolved any minor conflicts that arose during the integration, focusing on the smallest, most powerfull changes. “You’re undermining my power!” the Merge Master screamed, his form shrinking.
+Guido skillfully used git checkout main to examine the state of the main branch and merged all pull requests after the team approved them, flawlessly integrating the changes from back into the trunk. He resolved any minor conflicts that arose during the integration, focusing on the smallest, most powerful changes. “You’re undermining my power!” the Merge Master screamed, his form shrinking.
 
 As Guido relentlessly pushed integrated changes to main, the Merge Master weakened, his chaotic energy dissolving. His monstrous form collapsed into a pile of harmless, easily-resolvable merge conflicts. 
 
